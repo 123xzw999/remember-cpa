@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPA 概念记忆 · 六科名词定义与概念关联图谱</title>
+<meta name="description" content="CPA 六科（会计 / 审计 / 财管 / 税法 / 经济法 / 战略）核心名词的定义、一句话理解、概念之间的关联、易混辨析与记忆锚点。纯静态，零依赖。">
+<meta name="keywords" content="CPA,注册会计师,会计,审计,财务成本管理,税法,经济法,战略,名词解释,概念关联,理解记忆">
+<meta name="author" content="remember-cpa">
+<meta property="og:title" content="CPA 概念记忆">
+<meta property="og:description" content="六科 · 124 个核心概念 · 定义 + 理解 + 关联 + 辨析">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+</head>
+<body>
+
+<!-- 登录门禁 -->
+<div class="gate" id="gate">
+  <div class="gate-card">
+    <div class="gate-mark">CPA</div>
+    <div class="gate-brand">CPA 概念记忆</div>
+    <p class="gate-sub">六科名词 · 概念关联 · 理解记忆</p>
+    <form id="gateForm" autocomplete="off">
+      <label class="gate-f">
+        <span>账号</span>
+        <input type="text" id="gUser" placeholder="请输入账号" autocomplete="username" spellcheck="false">
+      </label>
+      <label class="gate-f">
+        <span>密码</span>
+        <input type="password" id="gPass" placeholder="请输入密码" autocomplete="current-password">
+      </label>
+      <div class="gate-err" id="gErr"></div>
+      <button type="submit" class="btn primary gate-btn">进 入</button>
+    </form>
+    <div class="gate-foot">量变到质变的过程 需要的不是天赋 而是坚持和耐心</div>
+  </div>
+</div>
+
+<!-- 公告 -->
+<div class="notice" id="notice">
+  <div class="notice-card">
+    <div class="notice-h">
+      <div>
+        <div class="notice-lbl">使用须知 · 开发者寄语</div>
+        <div class="notice-tt">请先读完再开始</div>
+      </div>
+      <button class="notice-x" id="noticeX" aria-label="关闭">✕</button>
+    </div>
+    <div class="notice-b">
+      <section>
+        <h4>一、谨慎使用，仅供参考</h4>
+        <p>本站所有内容<strong>仅供备考参考</strong>，请谨慎使用。名词定义力求贴合教材口径，但表述经过简化，考试作答请以当年教材原文为准。发现偏差，以教材为最终标准。</p>
+      </section>
+
+      <section>
+        <h4>二、关于开发者：专注个人，别搞隐性崇拜</h4>
+        <p>各位使用者注意：<strong>请专注个人。</strong></p>
+        <p>本开发者没啥实力，站里的内容全是 AI 写的，我只是把计算机语言的框架学通了而已。<strong>各位也能做到</strong>——专注个人努力就好。</p>
+        <p class="notice-en">停止监视活动。I just a normal person, a normal person, a normal person！</p>
+        <p><strong>不要搞隐性崇拜</strong>，拜托各位使用者。</p>
+      </section>
+
+      <section>
+        <h4>三、关于这个行业：财务的精髓与产业出海</h4>
+        <p>中国产业出海，尤其是尖端科技领域，目前依旧受技术水平影响。但是其他国家的先进科技技术已经接近物理极限，所以中国赶上来是早晚的事情。</p>
+        <p>到那时，中国高科技产品全线出海，那时候比较的就不单纯是技术水平和工艺，还有<strong>舆论和营销</strong>。</p>
+        <p>希望各位使用者能够学会<strong>财务的精髓</strong>，并且相信民族科技产业。在以后你们有了专业能力、且年龄合适的时候，会有人招聘你们，并且成为核心管理层。</p>
+        <p class="notice-key">所以，必须保证自己的专业能力。</p>
+      </section>
+    </div>
+    <div class="notice-f">
+      <button class="btn primary" id="noticeOk">我已阅读，开始学习</button>
+    </div>
+  </div>
+</div>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#/"><span class="dot"></span>CPA 概念记忆</a>
+    <nav class="nav">
+      <a href="#/">首页</a>
+      <a href="#/subject/accounting">会计</a>
+      <a href="#/subject/audit">审计</a>
+      <a href="#/subject/finance">财管</a>
+      <a href="#/subject/tax">税法</a>
+      <a href="#/subject/law">经济法</a>
+      <a href="#/subject/strategy">战略</a>
+      <a href="#/path">路径</a>
+      <a href="#" id="navNotice">须知</a>
+    </nav>
+    <span class="prog-mini" id="progMini">已掌握 0 / 127</span>
+    <button class="logout" id="logoutBtn">退出</button>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <div class="empty"><div class="big">🧠</div>加载中…</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap" style="padding-bottom:0">
+    <div class="kai">量变到质变的过程 需要的不是天赋 而是坚持和耐心</div>
+    <div style="margin-top:10px">
+      CPA 概念记忆 · 会计 / 审计 / 财管 / 税法 / 经济法 / 战略 ｜ 纯静态 · 零依赖<br>
+      名词定义按教材口径整理并做了简化表述，考试作答请以当年教材原文为准。<br>
+      本站仅用于学习，不构成任何形式的商业建议。
+    </div>
+    <div style="margin-top:8px;opacity:.55">© <span id="year"></span> remember-cpa</div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="assets/js/data-accounting.js"></script>
+<script src="assets/js/data-audit.js"></script>
+<script src="assets/js/data-finance.js"></script>
+<script src="assets/js/data-tax.js"></script>
+<script src="assets/js/data-law.js"></script>
+<script src="assets/js/data-strategy.js"></script>
+<script src="assets/js/data-path.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
